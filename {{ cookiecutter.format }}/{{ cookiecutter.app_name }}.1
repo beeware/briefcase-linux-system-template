@@ -17,7 +17,7 @@
 
 .SH COPYRIGHT
 .PP
-Copyright {% now 'local', '%Y' %} {{ cookiecutter.author }}
+Copyright {% now 'local', '%Y' %} {{ cookiecutter.pep621.authors|map(attribute='name')|lexical_join }}
 
 .fi
 .RE
